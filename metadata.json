@@ -1,0 +1,10 @@
+{
+  "name": "4ce Ghost",
+  "description": "Tienda premium de paneles y herramientas para Free Fire con soporte 24/7 y seguridad garantizada.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
